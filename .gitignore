@@ -2,7 +2,7 @@
 **/process.log
 *.o
 *.exe
-**/tests
+**/data
 **/build-win
 **/build-linux
 *.webm
