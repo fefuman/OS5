@@ -148,7 +148,7 @@ int receive_line(Socket socket, char* buffer, size_t size) {
         int result = recv(socket, &ch, 1, 0);
 
         if (result < 0) {
-            if (errno == EINTR) {
+            if (errno == EINTR) 
                 continue;
             return -1;
         }
