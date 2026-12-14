@@ -1,0 +1,8 @@
+**/build/
+**/process.log
+*.o
+*.exe
+**/tests
+**/build-win
+**/build-linux
+*.webm
