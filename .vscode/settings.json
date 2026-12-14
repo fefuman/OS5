@@ -1,3 +1,3 @@
 {
-    "cmake.sourceDirectory": "C:/Users/Dnsus/VScodeProjects/OS5/includes"
+    "cmake.sourceDirectory": "${workspaceFolder}"
 }
