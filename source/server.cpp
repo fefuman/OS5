@@ -342,16 +342,8 @@ int main() {
 #endif
         Socket client = accept(server, (struct sockaddr*)&client_addr, &client_len);
 
-        if (client == INVALID_SOCKET) {
-#ifdef _WIN32
-            if (WSAGetLastError() == WSAEINTR || !working)
-                continue;
-#else
-            if (errno == EINTR || !working)
-                continue;
-#endif
+        if (client == INVALID_SOCKET)
             continue;
-        }
 
         char ip[INET_ADDRSTRLEN];
 #ifdef _WIN32
